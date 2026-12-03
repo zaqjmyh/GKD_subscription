@@ -134,7 +134,7 @@ export default defineGkdApp({
           activityIds: 'com.luna.biz.main.main.MainActivity',
           // excludeMatches: 'FrameLayout > ViewGroup[text=null][text.length=null][desc$="畅听"]',
           anyMatches: [
-            '[vid="ui"] >3 @[clickable=true] < ViewGroup +3 View > [text="今日畅听"] + [text^="第" || text$="个"]',
+            '[vid="ui"] >3 @[clickable=true] < ViewGroup +3 View > [text^="立即解锁 第"] + [text$="天畅听"]',
             '@[childCount=0][left!=0] < ViewGroup[childCount=1] <n FrameLayout[childCount=5] <<6 FrameLayout <<4 [id="android:id/content"]',
           ],
           snapshotUrls: [
@@ -154,7 +154,7 @@ export default defineGkdApp({
           key: 1,
           activityIds: 'com.luna.biz.main.main.MainActivity',
           matches:
-            '@UIView[clickable=true][width>=prev.width] +(4,5) [text*="第"][text$="天畅听"]',
+            '@UIView[clickable=true][width>=prev.width] +(4,5) [text^="第"][text$="天畅听"]',
           snapshotUrls: [
             'https://i.gkd.li/i/30630741',
             'https://i.gkd.li/i/30631201',
