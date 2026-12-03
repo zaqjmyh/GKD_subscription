@@ -154,7 +154,7 @@ export default defineGkdApp({
           key: 1,
           activityIds: 'com.luna.biz.main.main.MainActivity',
           matches:
-            '@UIView[clickable=true][width>=prev.width] +(4,5) [text*="解锁"][text$="天畅听"]',
+            '@UIView[clickable=true][width>=prev.width] +(4,5) [text*="第"][text$="天畅听"]',
           snapshotUrls: [
             'https://i.gkd.li/i/30630741',
             'https://i.gkd.li/i/30631201',
